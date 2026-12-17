@@ -23,11 +23,3 @@ dependencies {
     implementation 'com.github.crbase:crbeauty_android_library:4.0.0'
 }
 ```
-
-## 发布到 JitPack
-
-1. 将本目录推送到 GitHub 仓库 `https://github.com/crbase/crbeauty_android_library.git`
-2. 推送本地标签 `4.0.0`
-3. 在 JitPack 打开：`https://jitpack.io/#crbase/crbeauty_android_library/4.0.0`
-
-对应的 JitPack 安装命令见 `jitpack.yml`。
